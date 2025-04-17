@@ -1,7 +1,8 @@
 # UX Flow
 
 ## Purpose:
-Describe the user experience flow, including the navigation and interaction within the app.
+The UX Flow section outlines how users interact with Poli-SEE, providing developers with a clear sequence of user actions, screen transitions, and system responses. It ensures a smooth, intuitive experience by mapping out the user journey—from discovering local candidates to exploring their policy positions. This section helps developers build consistent and user-friendly interfaces by detailing expected behaviors and navigation logic. It also bridges the gap between design and development, aligning the app’s technical implementation with its intended user experience.
+
 
 ## Wireframes
 Visual sketches of each app screen.
