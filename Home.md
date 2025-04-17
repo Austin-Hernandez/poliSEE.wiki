@@ -4,11 +4,14 @@
 </p>
 
 ## Purpose:
-Provide a high-level overview of the project, including its goals and objectives
+Poli-SEE is designed to inform users about political candidates in their area and their positions on key policies. The app presents this information in a clear, accessible format that makes it easy for users to understand where each candidate stands. By focusing on simplicity and clarity, Poli-SEE ensures that users can quickly grasp the most important details to make informed decisions when voting.
 
 ## Brief Description:
+Poli-SEE is a user-friendly app that helps voters make informed decisions by clearly presenting information about local political candidates and their policy positions. It simplifies complex political data into an accessible format that’s easy to navigate and understand.
 
 ## Main Features:
+* Overview of candidates’ stances on key issues
+* Simple, digestible summaries of policies and votes
 
 ## Technologies Used:
 Dart/Flutter, FlutterFlow, Firestore, Firebase
