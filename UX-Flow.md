@@ -5,7 +5,7 @@ The UX Flow section outlines how users interact with Poli-SEE, providing develop
 
 
 ## Wireframes
-Visual sketches of each app screen.
+<img width="911" alt="Screenshot 2025-04-25 at 9 10 11 AM" src="https://github.com/user-attachments/assets/4689fe66-581d-42eb-a3a9-2be92bf8bca1" />
 
 ## App Screen Flow
 Flowchart showing the sequence of user interactions and transitions between screens.
