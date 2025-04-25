@@ -35,7 +35,7 @@ After successfully logging in or signing up:
 
 ---
 
-## Admin User**
+## **Admin User**
 
 **Starting Point:**  
 Admin users also **sign up** or **log in** through the same **Sign-Up** or **Login** screens.
@@ -59,3 +59,6 @@ After logging in:
 - After submitting feedback, admins are returned to the **Search Page**.
 
 ---
+![IMG_1776C5A65D8F-1](https://github.com/user-attachments/assets/f7b0c934-1324-489a-be5a-973633dae79a)
+
+
