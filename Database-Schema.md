@@ -7,10 +7,16 @@ Detail the structure of the Firestore database used in the app.
 Visual representation of the collections and documents.
 
 ## Collections and Documents:
-Description of each collection and the structure of its documents.
+Description of each collection and the structure of its documents. 
+- Users
+- Candidates
+- WTAU
 
 ## Fields and Data Types:
 Details of the fields within each document, including data types and any relationships between collections.
+- Users
+- Candidates
+- WTAU
 
 JSON Schema:
 305Soft standard JSON schema
