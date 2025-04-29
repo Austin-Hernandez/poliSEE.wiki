@@ -14,7 +14,11 @@ Poli-SEE is a user-friendly app that helps voters make informed decisions by cle
 * Simple, digestible summaries of policies and votes
 
 ## Technologies Used:
-Dart/Flutter, FlutterFlow, Firestore, Firebase
+*Flutterflow (Frontend)
+*Firebase (Backend user authentication and app analytics)
+*Firestore (Backend storage of user credential and relevant information)
+*Dart (Custom function for the app)
+*Genymotion (Emulation/Testing)
 
 
 *** 
