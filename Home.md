@@ -28,11 +28,3 @@ Poli-SEE is a user-friendly app that helps voters make informed decisions by cle
 * Firestore (Backend storage of user credential and relevant information)
 * Dart (Custom function for the app)
 * Genymotion (Emulation/Testing)
-
-*** 
-* UX Flow
-* Database Schema
-* Metrics
-* API Documentation
-* Backend Services
-
