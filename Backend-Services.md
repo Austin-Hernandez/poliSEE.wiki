@@ -8,13 +8,13 @@ Configuration and usage of Authentication, including the authentication method(s
 - Configuration
 - Usage
 
-# Authentication Usage
+### Authentication Usage
 - Authentication in Poli-See is used to verify user identities during login and to manage secure account creation for personalized features like saving favorite candidates.
 
-## Authentication Methods
+### Authentication Methods
 - Email/Password: Poli-See uses email and password-based authentication to allow users to create accounts, sign in, and access their personalized political insights securely.
 
-## Custom Authentication Rules
+### Custom Authentication Rules
 - Poli-See relies on standard Firebase Authentication methods, with no additional custom authentication rules implemented at this time.
 
 ## Database Security:
