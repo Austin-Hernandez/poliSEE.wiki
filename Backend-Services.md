@@ -8,7 +8,7 @@ Configuration and usage of Authentication, including the authentication method(s
 - Configuration
 - Usage
 
-## Authentication Usage
+# Authentication Usage
 - Authentication in Poli-See is used to verify user identities during login and to manage secure account creation for personalized features like saving favorite candidates.
 
 ## Authentication Methods
