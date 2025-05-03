@@ -10,7 +10,7 @@ This document outlines the configuration and usage of the backend services integ
 - Authentication in Poli-See is used to verify user identities during login and to manage secure account creation for personalized features like saving favorite candidates.
 
 ### Authentication Methods
-- Email/Password: Poli-See uses email and password-based authentication to allow users to create accounts, sign in, and access their personalized political insights securely.
+- **Email/Password:** Poli-See uses email and password-based authentication to allow users to create accounts, sign in, and access their personalized political insights securely.
 
 ### Custom Authentication Rules
 - Poli-See relies on standard Firebase Authentication methods, with no additional custom authentication rules implemented at this time.
