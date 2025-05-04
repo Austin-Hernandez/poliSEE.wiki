@@ -59,6 +59,6 @@ After logging in:
 - After submitting feedback, admins are returned to the **Search Page**.
 
 ---
-![IMG_1776C5A65D8F-1](https://github.com/user-attachments/assets/f7b0c934-1324-489a-be5a-973633dae79a)
+![IMG_21618340537C-1](https://github.com/user-attachments/assets/b737e0f3-b6b1-42cf-986f-6d398233d5d6)
 
 
