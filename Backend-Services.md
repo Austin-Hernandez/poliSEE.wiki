@@ -16,7 +16,12 @@ This document outlines the configuration and usage of the backend services integ
 - Poli-See relies on standard Firebase Authentication methods, with no additional custom authentication rules implemented at this time.
 
 ## Database Security:
-Describe database security rules and how/where they are set.
+How/where it is set: The database security rules are set by Flutterflow and Firebase.
+
+**Rules:**
+
+-Write/read access
+-Delete/create access
 
 ## Metrics/Analytics:
 Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
