@@ -21,6 +21,7 @@ How/where it is set: The database security rules are set by Flutterflow and Fire
 **Rules:**
 
 -Write/read access.
+
 -Delete/create access.
 
 ## Metrics/Analytics:
