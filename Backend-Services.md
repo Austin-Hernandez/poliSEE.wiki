@@ -28,3 +28,24 @@ How/where it is set: The database security rules are set by Flutterflow and Fire
 Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
 - Firebase Analytics Integration
 - Data collection
+
+
+### Metrics/Analytics
+
+**Metric 1 – Registration Rate**
+Measured using Google Analytics to track user sign-ups and onboarding flow completion.
+
+**Metric 2 – Net Promoter Score (NPS)**
+Collected through an in-app survey that prompts users after a set number of logins. Responses are logged as custom events in Google Analytics for analysis.
+
+**Metric 3 – Daily Active Users (DAU)**
+Tracked using Firebase Analytics' built-in "Active Users" metric, which records unique users engaging with the app each day.
+
+**Metric 4 – Click-Through Rate (CTR)**
+Custom events track user movement through Poli-See’s “Golden Path” — specifically from the Search page to Candidate profiles — to calculate the percentage of users who complete the intended flow.
+
+**Metric 5 – Goal Completion Rate**
+Custom events are configured to measure the completion of key in-app actions, such as saving a candidate or viewing multiple profiles.
+
+**Metric 6 – Time Since Last Login**
+Monitored in Firebase Analytics to understand user return patterns and inactivity gaps.
