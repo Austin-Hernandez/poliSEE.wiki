@@ -29,6 +29,14 @@ Describe how all metrics are collected referring to specific services on the bac
 - Firebase Analytics Integration
 - Data collection
 
+- Purpose.
+- Authentication.
+- Cloud Functions.
+- Database Security.
+- Metrics/Analytics. 
+- A/B Testing.
+- Remote Configuration.
+
 **Metric 1 – Registration Rate**
 Measured using Google Analytics to track user sign-ups and onboarding flow completion.
 
