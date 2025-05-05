@@ -11,7 +11,7 @@ The architecture of Poli-SEE consists of a Flutter-based frontend and a Firebase
 ## Frontend Architecture
 The frontend of the Poli-See app is developed using FlutterFlow, a visual development platform that simplifies UI development through a drag-and-drop interface. The architecture is designed for modularity, scalability, and efficient collaboration between designers and developers.
 
-*** Major Components
+### Major Components
 Widgets
 Widgets serve as the reusable building blocks of the app’s interface. Poli-See relies on several key widget types:
 
@@ -21,7 +21,7 @@ Widgets serve as the reusable building blocks of the app’s interface. Poli-See
 
 - ListView Widget – Displays scrollable content such as search results, candidate profiles, or research items.
 
-*** Screens
+### Screens
 The app is organized into a series of core screens, each serving a specific function:
 
 - Login / Signup Screen – Allows users to register or access their accounts.
@@ -34,15 +34,15 @@ The app is organized into a series of core screens, each serving a specific func
 
 - Candidate Creation Screen – Lets the admin create and update candidate records in the database.
 
-*** UI Design Workflow
+### UI Design Workflow
 All user interface designs begin in Figma, where the visual identity and user experience are mapped out. Once approved, these designs are recreated in FlutterFlow using widgets and logic connections, ensuring consistent functionality and user flow.
 
-*** Tools & Technologies
+### Tools & Technologies
 FlutterFlow – The primary tool used for frontend development, offering a visual editor for screens, widgets, and logic flows.
 
 Figma – Used for UI/UX design, prototyping, and review prior to implementation.
 
-*** Interaction with Backend
+### Interaction with Backend
 The frontend communicates with Firebase services via API calls to handle user authentication and real-time data updates.
 
 - Authentication – Managed through Firebase Authentication when users log in or register.
