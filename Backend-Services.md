@@ -25,17 +25,38 @@ How/where it is set: The database security rules are set by Flutterflow and Fire
 -Delete/create access.
 
 ## Metrics/Analytics:
-Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
-- Firebase Analytics Integration
-- Data collection
+Poli-See uses Firebase Analytics to collect app usage data and track key user interactions automatically and manually, enabling informed product decisions and continuous improvement.
 
-- Purpose.
-- Authentication.
-- Cloud Functions.
-- Database Security.
-- Metrics/Analytics. 
-- A/B Testing.
-- Remote Configuration.
+### Firebase Analytics Integration
+Firebase Analytics is integrated directly through FlutterFlow, allowing automatic tracking of standard user behaviors such as screen views, session durations, and engagement metrics without requiring additional code.
+
+### Custom Event Tracking
+In addition to automatic tracking, Poli-See tracks custom metrics that are critical to product strategy:
+
+- WTAU (Where They Align Usage): A custom event is triggered when users interact with features that compare candidate positions with their own values. This data is stored in Firestore to analyze usage trends and evaluate the value of the issue alignment feature.
+
+- NPS (Net Promoter Score): After a user signs in for the third time, a custom NPS survey event is triggered via frontend logic. This survey pop-up collects user sentiment data, which is then written to Firestore for analysis and tracking over time.
+
+### Authentication Context
+User interactions tracked via Firebase Analytics are automatically associated with their Firebase Authentication ID (if logged in), enabling anonymized yet personalized data collection for metrics.
+
+### Remote Configuration
+Poli-See uses Firebase Remote Config to dynamically adjust app behavior and feature exposure without requiring an app update.
+
+### FlutterFlow + Firebase Integration
+FlutterFlow provides built-in support for Firebase Remote Config, allowing configuration values to be defined in Firebase and accessed from within the app interface. Common use cases include:
+
+- Enabling or disabling the NPS survey pop-up logic.
+
+- Controlling feature rollout for tools like WTAU (Where They Align).
+
+- Adjusting UI text or toggling elements (e.g., showing an announcement bar or update message).
+
+### Targeted Experiences
+Remote Config can be combined with user segmentation and Firebase Analytics audiences to tailor experiences — such as showing different onboarding flows to new users or triggering experiments for specific regions or user behaviors.
+
+###  A/B Testing Support
+Remote Config values are used alongside Firebase A/B Testing to test changes in UI, feature timing (e.g., when the NPS appears), or feature visibility, providing data-driven validation of user experience changes.
 
 **Metric 1 – Registration Rate**
 Measured using Google Analytics to track user sign-ups and onboarding flow completion.
