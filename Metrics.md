@@ -21,6 +21,23 @@ How It’s Measured:
 - CSAT: Optional in-app surveys asking users to rate their experience from 1 to 5; stored via Firestore or third-party survey tools.
 
 ## Engagement
+Definition: Measures how frequently and meaningfully users interact with Poli-See.
+
+Key Metrics:
+
+- Daily Active Users (DAU)
+- Number of Searches
+- Search Feature Usage Rate
+- Time on App / Average Session Length
+- Click-Through Rate (CTR) from Search to Candidate
+- Notification Click-Through Rate
+
+How It’s Measured:
+
+- DAU: Automatically tracked via Firebase Analytics.
+- Session Length: Measured through Firebase’s engagement metrics.
+- Search Events & CTR: Captured via custom Firebase events, especially for tracking "Search > Candidate" flow.
+- Notifications: Click-throughs measured via Firebase Cloud Messaging (FCM) analytics or integrated third-party tools.
 
 ## Adoption
 
