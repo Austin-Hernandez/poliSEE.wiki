@@ -52,7 +52,26 @@ The frontend communicates with Firebase services via API calls to handle user au
 - Admin Features – The product owner, using an admin account, can create and edit candidate profiles through the frontend, with changes instantly reflected in the backend.
 
 ## Backend Architecture
-Overview of the backend structure, including the server, database, and third-party services.
-- Authentication Service
-- Firestore Database
-- Firebase Analytics
+
+The backend of Poli-SEE is leverages Firebase, which enables real-time data synchronization, scalable user management, and seamless integration with external services. The backend consists of the following major components:
+
+### Authentication Service
+
+Firebase Authentication handles all user sign-ins and account management. Users can register or log in using email and password credentials. Specific accounts can be given admin privileges by directly editing a boolean value under the account in Firebase. Admin users have permission to perform CRUD operations on articles.
+
+### Firestore Database
+
+Cloud Firestore is a NoSQL, document-oriented database that supports real-time syncing across client devices.
+
+Key collections in the database include:
+
+- **users**: Stores user role and favorites articles.
+- **candidates**: Contains detailed profiles for each politician, including name, district, party, issue stances, and more.
+
+Firestore rules ensure secure, role-based access to these collections, preventing unauthorized reads or writes.
+
+### Firebase Analytics
+
+Firebase Analytics provides insight into user engagement and app usage patterns. Events such as login, search activity, article favoriting, and admin actions are tracked to help improve the product based on user behavior. These analytics inform decisions on UI improvements, feature prioritization, and performance optimization.
+
+Data collected through Firebase Analytics is aggregated and anonymized, respecting user privacy while supporting data-driven iteration of Poli-SEE.
