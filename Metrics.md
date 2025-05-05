@@ -8,7 +8,6 @@ The **HEART Framework**, developed by Google, helps measure user experience acro
 
 ## Happiness
 Definition: Measures user satisfaction and perception of value.
-
 Key Metrics:
 - Net Promoter Score (NPS)
 - App Store Ratings
@@ -22,7 +21,6 @@ How It’s Measured:
 
 ## Engagement
 Definition: Measures how frequently and meaningfully users interact with Poli-See.
-
 Key Metrics:
 
 - Daily Active Users (DAU)
@@ -40,6 +38,20 @@ How It’s Measured:
 - Notifications: Click-throughs measured via Firebase Cloud Messaging (FCM) analytics or integrated third-party tools.
 
 ## Adoption
+Definition: Measures how many new users start using the app or key features.
+Key Metrics:
+
+- App Downloads
+- Account Creations
+- App Launches
+- Registration Rate
+
+How It’s Measured:
+
+- Downloads: Tracked via Google Play Console and App Store Connect.
+- Registrations: Tracked through Firebase Authentication.
+- App Launches & Registrations: Tracked via Firebase Analytics and custom events.
+- Registration Rate: Calculated as the ratio of completed signups to registration page views.
 
 ## Retention
 
