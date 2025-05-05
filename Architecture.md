@@ -30,7 +30,7 @@ The app is organized into a series of core screens, each serving a specific func
 
 - Candidate Screen – Displays detailed profiles, including issue positions and recent news.
 
-- Admin Research Screen – A restricted-access interface for curating and managing article summaries or research content.
+- Admin Screen – A restricted-access interface for curating and managing article summaries or research content.
 
 - Candidate Creation Screen – Lets the admin create and update candidate records in the database.
 
