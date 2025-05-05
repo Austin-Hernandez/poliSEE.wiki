@@ -1,10 +1,11 @@
 # Database Schema
 
 ## Purpose:
-Detail the structure of the Firestore database used in the app.
+Poli-SEE’s Firestore database is structured around key collections like `users`, `candidates`, `ratings`, and `wtaufeedback`. Each collection stores structured, role-specific data—for example, user roles and login activity, candidate profiles, app feedback scores, and article usefulness ratings. This setup supports real-time updates, scalable queries, and secure role-based access.
+
 
 ## Database Diagram:
-Visual representation of the collections and documents.
+![image](https://github.com/user-attachments/assets/552ae155-b935-4298-b381-21f119431bb2)
 
 ## Collections and Documents:
 Description of each collection and the structure of its documents. 
