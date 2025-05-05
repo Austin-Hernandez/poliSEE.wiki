@@ -25,7 +25,7 @@ Description of each collection and the structure of its documents.
   - MiddleInitial: Candidate's middle initial (string)
   - Party: Candidate's political party (string)
 - Ratings
-  - customer_service: ??? Ask Ryan (int)
+  - customer_service: the score out of 5 that the user rates the app on an in-app survey (int)
   - nps_score: The score that the user gives in response to their NPS survey (int)
 - wtaufeedback: Keeps track of which articles are rated useful by users.
   - candidateName: The last name of the candidate whose article has been rated by the user. (string)
