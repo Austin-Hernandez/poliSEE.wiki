@@ -13,15 +13,11 @@ Key Metrics:
 - Net Promoter Score (NPS)
 - App Store Ratings
 - App Store Reviews
-
-Customer Satisfaction (CSAT) Ratings
+- Customer Satisfaction (CSAT) Ratings
 
 How It’s Measured:
-
 - NPS: Triggered on the third login via a frontend pop-up; response logged to Firestore and tracked in Firebase Analytics via a custom event.
-
 - App Ratings & Reviews: Monitored through Google Play and iOS App Store dashboards.
-
 - CSAT: Optional in-app surveys asking users to rate their experience from 1 to 5; stored via Firestore or third-party survey tools.
 
 ## Engagement
