@@ -24,7 +24,7 @@ Widgets serve as the reusable building blocks of the app’s interface. Poli-See
 ### Screens
 The app is organized into a series of core screens, each serving a specific function:
 
-- Login / Signup Screen – Allows users to register or access their accounts.
+- Login / Signup Screens – Allows users to register or access their accounts.
 
 - Search Screen – Enables users to find candidates by name or district.
 
