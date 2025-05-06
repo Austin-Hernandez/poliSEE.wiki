@@ -57,5 +57,23 @@ How It’s Measured:
 - Registration Rate: Calculated as the ratio of completed signups to registration page views.
 
 ## Retention
+Definition: Measures how often users return and rely on Poli-See as a trusted tool.
+
+Key Metrics:
+
+- Return Rate (Day 1, Day 7, Day 30)
+- Starred (Favorited) Candidates
+- Log-in Rate
+- Notification Opt-in Rate
+- Return Visits to Candidate Profiles
+- Churn Rate
+
+How It’s Measured:
+
+- Retention Rates: Provided by Firebase Analytics cohort reports.
+- Favoriting: Logged via custom Firestore events when users save candidates.
+- Logins: Tracked via Firebase Authentication.
+- Candidate Re-visits: Measured by custom events tied to specific user IDs and content views.
+- Churn: Calculated by analyzing periods of inactivity per user ID.
 
 ## Task Success
