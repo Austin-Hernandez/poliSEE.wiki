@@ -77,3 +77,20 @@ How It’s Measured:
 - Churn: Calculated by analyzing periods of inactivity per user ID.
 
 ## Task Success
+Definition: Measures how efficiently users complete key tasks and achieve their goals.
+
+Key Metrics:
+
+- Search Success Rate
+- WTAU (Where They Align) Interactions
+- WTAU Positive Feedback Rate
+- Article Usefulness (e.g., "Was this useful?")
+- Click-to-Read Ratio (Search vs. Article Click)
+- Goal Completion Rate (e.g., saving a candidate)
+
+How It’s Measured:
+
+- WTAU Events: Custom events log alignment, interactions, and sentiment outcomes in Firestore.
+- Search-to-Click Metrics: Calculated by comparing users who search to those who click through to candidates or articles.
+- Usefulness Feedback: Collected via in-app surveys or rating prompts.
+- Goal Completion: Custom Firebase Analytics events triggered on successful task flows (e.g., saving a candidate, viewing multiple profiles).
